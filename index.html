@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMA | 3D Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="background-grid"></div>
+
+    <header class="site-header">
+        <a href="#" class="logo">FORMA<span>.</span></a>
+
+        <nav class="navigation">
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#product">Product</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="about">
+            <div class="hero-content">
+                <p class="eyebrow">THE FUTURE IS HERE</p>
+                <h1>Explore Another <span>Dimension.</span></h1>
+                <p class="hero-description">
+                    Experience the beauty of digital creativity
+                    through a new dimension.
+                </p>
+                <a href="#experience" class="hero-button">
+                    Discover More <span>↗</span>
+                </a>
+            </div>
+
+            <div class="scene">
+                <div class="scene-aura"></div>
+                <canvas id="three-canvas"></canvas>
+                <div class="scene-label">3D / EXPERIENCE</div>
+            </div>
+        </section>
+
+        <section class="experience" id="experience">
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT WE CREATE</p>
+                <h2>Featured <span>Experience</span></h2>
+                <p>Where imagination meets digital reality.</p>
+            </div>
+
+            <div class="cards">
+                <article class="glass-card reveal">
+                    <div class="card-number">01</div>
+                    <div class="card-symbol">✦</div>
+                    <h3>Creative Design</h3>
+                    <p>Visual experiences shaped by creativity and detail.</p>
+                </article>
+
+                <article class="glass-card reveal">
+                    <div class="card-number">02</div>
+                    <div class="card-symbol">◈</div>
+                    <h3>3D Interaction</h3>
+                    <p>Interactive digital spaces with depth and movement.</p>
+                </article>
+
+                <article class="glass-card reveal">
+                    <div class="card-number">03</div>
+                    <div class="card-symbol">◎</div>
+                    <h3>Future Vision</h3>
+                    <p>A fresh perspective on the future of the web.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- PRODUCT SHOWCASE -->
+
+        <section class="product-section" id="product">
+
+            <div class="product-content reveal">
+                <p class="eyebrow">INTRODUCING THE NEXT LEVEL</p>
+
+                <h2>Meet <span>ORBIT X</span></h2>
+
+                <p class="product-description">
+                    A conceptual digital object designed to explore
+                    the relationship between technology, art and space.
+                    Experience a new vision of futuristic design.
+                </p>
+
+                <div class="product-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">✦</span>
+                        <div>
+                            <h3>Premium Design</h3>
+                            <p>Minimal and futuristic appearance</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">◈</span>
+                        <div>
+                            <h3>Dynamic Motion</h3>
+                            <p>Fluid movement and interaction</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">◎</span>
+                        <div>
+                            <h3>Digital Experience</h3>
+                            <p>A new perspective on 3D design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#contact" class="product-button">
+                    Explore Project <span>↗</span>
+                </a>
+            </div>
+
+            <div class="product-visual reveal">
+                <div class="product-glow"></div>
+                <div class="product-orbit orbit-a"></div>
+                <div class="product-orbit orbit-b"></div>
+
+                <div class="product-object">
+                    <div class="object-core"></div>
+                    <div class="object-ring ring-a"></div>
+                    <div class="object-ring ring-b"></div>
+                </div>
+
+                <div class="product-tag">ORBIT X / 001</div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="contact" class="reveal">
+        <a href="#" class="logo">FORMA<span>.</span></a>
+        <p>Designed beyond the ordinary.</p>
+        <span class="footer-copy">© 2026 FORMA 3D Experience</span>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
